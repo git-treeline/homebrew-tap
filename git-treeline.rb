@@ -5,13 +5,13 @@
 class GitTreeline < Formula
   desc "Worktree environment manager — isolated ports, databases, and services across parallel development environments"
   homepage "https://github.com/git-treeline/cli"
-  version "0.60.0"
+  version "0.61.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/git-treeline/cli/releases/download/v0.60.0/git-treeline_0.60.0_darwin_amd64.tar.gz"
-      sha256 "db19fea94c9f48acc9427e274ff67be11a99f64c9f8c95cee584fd6c58852459"
+      url "https://github.com/git-treeline/cli/releases/download/v0.61.0/git-treeline_0.61.0_darwin_amd64.tar.gz"
+      sha256 "a852289d42bb55556aebb7a1eb5fff31252bd29cb31c36dd5aa4ac6a66d7d5fc"
 
       define_method(:install) do
         bin.install "git-treeline"
@@ -23,8 +23,8 @@ class GitTreeline < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/git-treeline/cli/releases/download/v0.60.0/git-treeline_0.60.0_darwin_arm64.tar.gz"
-      sha256 "f2251ae6e583708f73757ee9ab615b51b93867b4ccc57dda354e087356b30544"
+      url "https://github.com/git-treeline/cli/releases/download/v0.61.0/git-treeline_0.61.0_darwin_arm64.tar.gz"
+      sha256 "3c0bdae9d4c8b6a40ad87388cf836ab1ddd3fa366a88d4ed46639fbe81492d73"
 
       define_method(:install) do
         bin.install "git-treeline"
@@ -39,8 +39,8 @@ class GitTreeline < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/git-treeline/cli/releases/download/v0.60.0/git-treeline_0.60.0_linux_amd64.tar.gz"
-      sha256 "ee07a0159c4a6c6da4f0154982d3ddc2196da424cea4013a20c03363805c1a0c"
+      url "https://github.com/git-treeline/cli/releases/download/v0.61.0/git-treeline_0.61.0_linux_amd64.tar.gz"
+      sha256 "69fec614488d2ea253221557793443f3fe692fc98a1d381f334b4d7e809a67ee"
       define_method(:install) do
         bin.install "git-treeline"
         bin.install_symlink "git-treeline" => "gtl"
@@ -51,8 +51,8 @@ class GitTreeline < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/git-treeline/cli/releases/download/v0.60.0/git-treeline_0.60.0_linux_arm64.tar.gz"
-      sha256 "394c7c2c3c9ce672ddad1358a85fe4afd9e6edfb7ea6737f85d8e1cb484f8894"
+      url "https://github.com/git-treeline/cli/releases/download/v0.61.0/git-treeline_0.61.0_linux_arm64.tar.gz"
+      sha256 "a1d8a5a2a8432995c32ef769dc8170c95b3a5369f67acae9cd00d03b11621d7d"
       define_method(:install) do
         bin.install "git-treeline"
         bin.install_symlink "git-treeline" => "gtl"
